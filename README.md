@@ -8,11 +8,7 @@ I design and ship end-to-end AI systems—combining asynchronous **Python / Fast
 - 📖 **Building in Public:** Working through my 60-module [AI Engineering & Autonomous Agents Roadmap](https://github.com/Rakmo5/ai-engineering) from first principles (no black-box wrappers).
 - 🎯 **Open to:** Full-Time Software Engineer, Full-Stack, Backend, and Applied AI / GenAI Engineer roles (Pune / Remote India).
 
-<p align="left">
-  <a href="https://omkar-tilekar.github.io/Portfolio/"><img src="https://img.shields.io/badge/Portfolio-omkar--tilekar.github.io-0f172a?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/OmkarTilekar"><img src="https://img.shields.io/badge/LinkedIn-OmkarTilekar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:otilekar999@gmail.com"><img src="https://img.shields.io/badge/Email-otilekar999%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
+🌐 **[Portfolio](https://omkar-tilekar.github.io/Portfolio/)** · 💼 **[LinkedIn](https://www.linkedin.com/in/OmkarTilekar)** · 📫 **[otilekar999@gmail.com](mailto:otilekar999@gmail.com)**
 
 ---
 
@@ -30,33 +26,12 @@ I design and ship end-to-end AI systems—combining asynchronous **Python / Fast
 
 ### 🛠️ Tech Stack
 
-**Languages & Backend**  
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic_v2-E92063?style=flat-square&logo=pydantic&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,fastapi,nodejs,react,postgres,mongodb,redis,docker,aws,linux,git,pytorch,tensorflow,opencv&perline=8" alt="Tech Stack Icons" />
+</p>
 
-**AI, Agents & ML**  
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![RAG](https://img.shields.io/badge/Hybrid_RAG_%26_Evals-4F46E5?style=flat-square)
-![MCP](https://img.shields.io/badge/MCP-111827?style=flat-square)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-
-**Frontend, Databases & Cloud**  
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Qdrant](https://img.shields.io/badge/Qdrant_%2F_ChromaDB-DC244C?style=flat-square)
-![AWS](https://img.shields.io/badge/AWS_(EC2%2C_S3%2C_IAM%2C_VPC%2C_RDS)-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+- **AI & Agents:** LangGraph · LangChain · Hybrid RAG & Evals · Model Context Protocol (MCP) · Pydantic v2 · Qdrant · ChromaDB
+- **Cloud & Infra:** AWS (EC2, S3, IAM, VPC, RDS) · Docker · Linux · Git · CI/CD
 
 ---
 
